@@ -14,7 +14,9 @@ Terminais ferroviários; estações suburbanas; intercâmbios multimodais.
 
 ## Capturas e demonstração
 
-<!-- real-demo -->
+![Screenshot](assets/screen.png)
+
+![Demo](assets/demo.gif)
 
 Capturas reais são geradas pelo [workflow de testes](https://github.com/allyxzs/ara2332/actions).
 
